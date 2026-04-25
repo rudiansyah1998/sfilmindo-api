@@ -1,0 +1,38 @@
+{
+  "name": "@cutad/sfilmindo-api",
+  "version": "1.0.0",
+  "description": "CUTAD Film Indonesia API — Film Indonesia lengkap dengan subtitle",
+  "type": "module",
+  "main": "src-js/client.mjs",
+  "exports": {
+    ".": "./src-js/client.mjs"
+  },
+  "scripts": {
+    "example": "node examples/javascript.mjs"
+  },
+  "keywords": [
+    "cutad",
+    "sfilmindo",
+    "streaming",
+    "api",
+    "sdk",
+    "video",
+    "hls",
+    "m3u8",
+    "subtitle"
+  ],
+  "homepage": "https://www.cutad.web.id/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rudiansyah1998/sfilmindo-api"
+  },
+  "bugs": {
+    "url": "https://github.com/rudiansyah1998/sfilmindo-api/issues",
+    "email": "akunmyid@gmail.com"
+  },
+  "author": "CUTADX <akunmyid@gmail.com> (https://www.cutad.web.id)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
